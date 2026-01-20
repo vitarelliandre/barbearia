@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estilo Livre | Barbearia</title>
+
+  <!--Bootstrap-->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+    rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+         <a class="navbar-brand" href="#">
+          <img src="logo.png" alt="Estilo Livre" width="40">
+          Estilo Livre
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+            <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section id="home" class="bg-dark text-light text-center" style="margin-top: 30px">
+    <div class="container py-5">
+      <h1 class="display-4">Estilo Livre</h1>
+      <p class="lead">Seu estilo, nossa paixão.</p>
+      <a href="#contato" class="btn btn-primary btn-lg">Agende seu horário</a>
+    </div>
+  </section>
+
+  <section id="sobre" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-12">
+          <h2 class="text-center">Sobre Nós</h2>
+          <p class="text-center"> A Barbearia Estilo Livre une tradição e modernidade para oferecer cortes exclusivos, atendimento personalizado e um ambiente descontraído.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Nossos Serviços</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <h5 class="card-title">Corte de Cabelo</h5>
+              <p class="card-text">Cortes modernos e clássicos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <h5 class="card-title">Barba</h5>
+              <p class="card-text">Modelagem e cuidados especiais.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body text-center">
+              <h5 class="card-title">Hidratação</h5>
+              <p class="card-text">Tratamentos para cabelo e barba.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="depoimentos" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Depoimentos</h2>
+
+      <div id="carouselDepoimentos" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner text-center">
+          <div class="carousel-item active">
+            <p class="fs-5">"Atendimento excelente e corte impecável!"</p>
+            <strong>- João Silva</strong>
+          </div>
+          <div class="carousel-item">
+            <p class="fs-5">"Melhor barbearia da cidade."</p>
+            <strong>- Carlos Mendes</strong>
+          </div>
+          <div class="carousel-item">
+            <p class="fs-5">"Ambiente agradável e profissionais incríveis."</p>
+            <strong>- Rafael Costa</strong>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="py-5 bg-dark text-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Contato</h2>
+      <form class="row g-3">
+        <div class="col-md-6">
+          <input type="text" class="form-control" placeholder="Nome">
+        </div>
+        <div class="col-md-6">
+          <input type="email" class="form-control" placeholder="E-mail">
+        </div>
+        <div class="col-12">
+          <textarea class="form-control" rows="4" placeholder="Mensagem"></textarea>
+        </div>
+        <div class="col-12 text-center">
+          <button class="btn btn-primary">Enviar</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-3 bg-black text-light">
+    <p class="mb-0">© 2026 - Barbearia Estilo Livre</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+  </script>
+</body>
+</html>
